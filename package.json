@@ -1,0 +1,37 @@
+{
+  "name": "print-engine-pdf",
+  "version": "1.0.0",
+  "description": "Motor de renderização de relatórios corporativos - JSON para PDF profissional",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "print-engine": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "generate": "npm run build && node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "pdf",
+    "reports",
+    "generator",
+    "print-engine",
+    "html-to-pdf",
+    "relatorios"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

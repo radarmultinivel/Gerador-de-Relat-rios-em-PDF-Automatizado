@@ -1,0 +1,46 @@
+{
+  "//": "Desenvolvido por L. A. Leandro - Sao Jose dos Campos - SP - 19/05/2026",
+  "titulo": "Relatório Mensal de Desempenho Comercial",
+  "empresa": "TechSolutions Brasil Ltda",
+  "data": "2026-04-30",
+  "kpis": [
+    {
+      "rotulo": "Faturamento Total",
+      "valor": "R$ 2.847.590,00",
+      "variacao": 15.3
+    },
+    {
+      "rotulo": "Meta Atingida",
+      "valor": "104,2%",
+      "variacao": 4.2
+    },
+    {
+      "rotulo": "Novos Clientes",
+      "valor": "187",
+      "variacao": 22.7
+    },
+    {
+      "rotulo": "Ticket Médio",
+      "valor": "R$ 15.227,00",
+      "variacao": -2.1
+    }
+  ],
+  "tabela": {
+    "cabecalho": ["Mês", "Faturamento", "Despesas", "Lucro Líquido", "Meta (%)", "Status"],
+    "linhas": [
+      ["Janeiro",  "R$ 198.420,00", "R$ 142.350,00",  "R$ 56.070,00",  "92,3%", "Atingiu"],
+      ["Fevereiro","R$ 215.680,00", "R$ 148.200,00",  "R$ 67.480,00",  "96,1%", "Atingiu"],
+      ["Março",    "R$ 241.500,00", "R$ 155.800,00",  "R$ 85.700,00",  "103,5%","Excedeu"],
+      ["Abril",    "R$ 287.430,00", "R$ 168.900,00",  "R$ 118.530,00", "112,8%","Excedeu"],
+      ["Maio",     "R$ 263.750,00", "R$ 160.400,00",  "R$ 103.350,00", "105,2%","Excedeu"],
+      ["Junho",    "R$ 298.120,00", "R$ 172.600,00",  "R$ 125.520,00", "115,4%","Excedeu"],
+      ["Julho",    "R$ 256.800,00", "R$ 158.300,00",  "R$ 98.500,00",  "99,8%", "Atingiu"],
+      ["Agosto",   "R$ 272.400,00", "R$ 163.200,00",  "R$ 109.200,00", "106,1%","Excedeu"],
+      ["Setembro", "R$ 235.600,00", "R$ 152.100,00",  "R$ 83.500,00",  "94,2%", "Atingiu"],
+      ["Outubro",  "R$ 249.800,00", "R$ 156.800,00",  "R$ 93.000,00",  "97,5%", "Atingiu"],
+      ["Novembro", "R$ 218.090,00", "R$ 145.600,00",  "R$ 72.490,00",  "89,3%", "Abaixo"],
+      ["Dezembro", "R$ 610.000,00", "R$ 280.500,00",  "R$ 329.500,00", "145,6%","Excedeu"]
+    ]
+  },
+  "confidencialidade": "Documento confidencial — Propriedade da TechSolutions Brasil Ltda. Proibida a distribuição não autorizada."
+}
